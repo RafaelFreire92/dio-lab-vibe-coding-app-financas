@@ -1,88 +1,279 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# 💸 App de Finanças Pessoais com Vibe Coding
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
+PRD refinado com Gemini:
 
-## ✨ O que é Vibe Coding
-
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
-
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
-
-## 🎯 Desafio
-
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
-
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
-
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
-
-## 🪄 Etapas do Desafio
-
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
-
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
-
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
-
-```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
-
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
-
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
-
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
-
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
 ```
+ATUE COMO UM ENGENHEIRO DE PRODUTO E DESIGNER SÊNIOR.
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+Quero criar um aplicativo Web responsivo (mobile-first) de Organização de Finanças Pessoais baseado em conversa por texto com um Agente Financeiro proativo.
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
 
-### 2. Explorando o Lovable na Prática
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
+Idioma da interface e das interações: Português do Brasil (PT-BR).
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+Tom de voz: Educativo, acolhedor, simples e sem julgamentos (focado em iniciantes).
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
 
-### 3. Entregando o Desafio na DIO
 
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
+====================================================================
 
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+1. VISÃO GERAL E OBJETIVO DO MVP
 
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
+====================================================================
+
+- Problema: Iniciantes desistem de apps financeiros por causa de formulários manuais complexos e dificuldade em controlar cartão de crédito e compras parceladas.
+
+- Solução: Um app onde o usuário registra receitas, gastos à vista e compras parceladas digitando em linguagem natural no chat. Um Agente Financeiro organiza tudo automaticamente, projeta faturas futuras e envia alertas/dicas proativas.
+
+- Entrada no MVP: Apenas texto (não incluir áudio, câmera ou Open Finance agora).
+
+- Base sólida: Estruturar banco de dados limpo, autenticação de usuário e separação clara entre a interpretação da mensagem e os cálculos financeiros (cálculos devem ser 100% determinísticos em código).
+
+
+
+====================================================================
+
+2. ESTRUTURA DE TELAS E NAVEGAÇÃO
+
+====================================================================
+
+Use uma navegação limpa (bottom bar no mobile / sidebar no desktop) com as seguintes telas:
+
+
+
+1. Onboarding Rápido (após login/cadastro):
+
+   - Boas-vindas curtas.
+
+   - Campo opcional para informar renda mensal estimada.
+
+   - Opção de cadastrar o primeiro cartão de crédito (nome, limite, dia de fechamento, dia de vencimento) ou pular para o chat.
+
+
+
+2. Chat Principal (Tela Inicial / Home):
+
+   - Interface de conversa moderna onde o usuário digita frases como:
+
+     * "Gastei 85 no mercado no débito"
+
+     * "Recebi 3500 de salário"
+
+     * "Comprei um tênis de 400 em 4x no Nubank"
+
+   - Para cada registro interpretado, exibir um Card Compacto de Confirmação dentro do chat mostrando: tipo (receita/despesa), valor, categoria, forma de pagamento, data/fatura e parcelas (se houver).
+
+   - O Card deve ter botões rápidos de "Editar" e "Excluir".
+
+   - Se faltar alguma informação essencial (ex: valor ou qual cartão usar), o agente pergunta de forma curta antes de salvar.
+
+   - Exibir também mensagens proativas do Agente (alertas de fatura, resumo semanal e dicas de economia).
+
+
+
+3. Resumo e Relatórios:
+
+   - Cards no topo: Entradas do mês, Saídas à vista, Fatura atual, Saldo previsto.
+
+   - Gráfico simples de gastos por categoria (barras ou rosca).
+
+   - Radar de Parcelas: visão dos próximos 3 a 6 meses mostrando quanto já está comprometido em faturas futuras.
+
+   - Lista de transações recentes com filtro por mês/categoria e opção de editar ou excluir.
+
+
+
+4. Cartões e Faturas:
+
+   - Lista de cartões cadastrados com barra visual de limite usado vs. disponível.
+
+   - Detalhamento da fatura atual (aberta) e próximas faturas (com parcelas futuras listadas).
+
+   - Botão "Marcar fatura como paga" (deve quitar a fatura sem duplicar o valor como novo gasto nos relatórios por categoria).
+
+   - Botão para adicionar/editar cartões.
+
+
+
+5. Metas Financeiras:
+
+   - Cards com progresso visual (barra de progresso e percentual) para cada meta.
+
+   - Botão para criar nova meta (nome, valor-alvo, prazo) com cálculo automático de quanto guardar por mês.
+
+   - Botão rápido para registrar um aporte na meta.
+
+
+
+6. Configurações:
+
+   - Gerenciar categorias padrão (Alimentação, Moradia, Transporte, Saúde, Lazer, Assinaturas, Educação, Outros).
+
+   - Preferências de alertas proativos (ativar/desativar resumo semanal, alerta de 80% do limite/categoria, lembrete de vencimento de fatura).
+
+   - Dados da conta e opção de excluir conta/dados.
+
+
+
+====================================================================
+
+3. REGRAS DE NEGÓCIO CRÍTICAS (DETERMINÍSTICAS)
+
+====================================================================
+
+- Regra de Competência da Fatura:
+
+  * Compras no cartão feitas ANTES do dia de fechamento entram na fatura do mês atual.
+
+  * Compras feitas NO DIA do fechamento ou APÓS entram na fatura do mês seguinte.
+
+- Regra de Parcelamento:
+
+  * Uma compra parcelada (ex: R$ 400 em 4x) deve gerar 4 parcelas de R$ 100 distribuídas automaticamente nas faturas consecutivas correspondentes, vinculadas a um mesmo grupo de parcelamento.
+
+- Pagamento de Fatura:
+
+  * Pagar a fatura reduz o saldo em conta/caixa, mas NÃO deve ser somado novamente nos gráficos de despesas por categoria (evitar dupla contagem).
+
+- Agente Financeiro Proativo (Gatilhos):
+
+  * Alerta quando uma categoria ou fatura atingir 80% e 100% do limite definido.
+
+  * Resumo semanal automático com total gasto, maior categoria e saldo restante.
+
+  * Lembrete próximo ao fechamento e ao vencimento da fatura.
+
+  * Guardrail: O agente dá dicas comportamentais de economia, mas nunca recomenda compra/venda de investimentos ou ativos financeiros.
+
+
+
+====================================================================
+
+4. MODELAGEM DE BANCO DE DADOS SUGERIDA
+
+====================================================================
+
+Estruturar tabelas relacionais limpas vinculadas ao user_id (com RLS ativo):
+
+- profiles (id, full_name, monthly_income, proactive_alerts_enabled, created_at)
+
+- categories (id, user_id, name, icon, color, monthly_limit, is_default)
+
+- credit_cards (id, user_id, name, credit_limit, closing_day, due_day)
+
+- invoices (id, user_id, credit_card_id, month, year, total_amount, status [open/closed/paid], paid_at)
+
+- installment_groups (id, user_id, description, total_amount, total_installments, credit_card_id, created_at)
+
+- transactions (id, user_id, type [income/expense], description, amount, date, payment_method [debit_pix_cash/credit_card], category_id, credit_card_id, invoice_id, installment_group_id, installment_number)
+
+- goals (id, user_id, name, target_amount, current_amount, deadline)
+
+- chat_messages (id, user_id, sender [user/agent], content, message_type [text/transaction_card/proactive_alert], related_transaction_id, created_at)
+
+
+
+====================================================================
+
+5. DIRETRIZES DE DESIGN (UI/UX)
+
+====================================================================
+
+- Visual limpo, moderno, leve e confiável (estilo fintech amigável).
+
+- Paleta sugerida: fundo claro (off-white/cinza muito suave), verde esmeralda para ações positivas/receitas, coral/vermelho suave para alertas/despesas e azul/roxo discreto para o Agente Financeiro.
+
+- Cards com bordas arredondadas, boa legibilidade numérica (valores em R$ formatados corretamente no padrão brasileiro: R$ 1.250,00).
+
+- Responsividade total: excelente usabilidade tanto em tela de celular quanto em desktop.
+
+
+
+====================================================================
+
+6. ESCOPO NEGATIVO (NÃO IMPLEMENTAR AGORA)
+
+====================================================================
+
+- Não incluir integração bancária (Open Finance).
+
+- Não incluir upload de áudio, foto de nota fiscal ou leitura de PDF/OFX.
+
+- Não incluir gestão de investimentos, ações ou criptomoedas.
+
+- Não incluir contas conjuntas ou múltiplos usuários na mesma conta.
+
+
+
+Comece criando a estrutura completa de navegação, o banco de dados, o fluxo de autenticação, o chat funcional com parser inteligente de transações (incluindo cartões e parcelas) e os painéis sincronizados em tempo real.
+```
+Interações com o Lovable:
+> {PRD}
+
+> Corrigir erro de build
+
+> Você agora poderia trabalhar na parte visual ? atualmente ele se encontra dessa forma em anexo, o que não é viável para se utilizar
+
+Resultado final no Lovable: https://clara-pocket-planner.lovable.app
+
+<img width="1888" height="940" alt="image" src="https://github.com/user-attachments/assets/8ecc6746-5069-413d-862b-9b5c827601f3" />
+
+<img width="1887" height="934" alt="image" src="https://github.com/user-attachments/assets/17ae106d-4670-473d-9568-819cbd1f4528" />
+
+<img width="1909" height="941" alt="image" src="https://github.com/user-attachments/assets/bcc5b734-8a21-4889-9717-4b856b8a02b4" />
+
+# Clara — Sua Organizadora Financeira Pessoal
+
+> **Você conversa, ela cuida das contas.**
+
+---
+
+## 💬 Registro Natural
+Você registra seus gastos falando naturalmente. Basta escrever algo como:
+- *"Gastei 85 no mercado no débito"*
+- *"Comprei um tênis de 400 em 4x no Nubank"*
+
+A Clara entende automaticamente o **valor**, a **data**, a **categoria** e o **cartão**. Antes de salvar, ela mostra os detalhes para você confirmar ou ajustar.
+
+## 🧮 Contas sem Errar
+Os números não vêm da conversa: são calculados de forma fixa e precisa.
+- **Fechamento inteligente:** compras antes do dia de fechamento entram na fatura atual; no dia ou depois, vão para a seguinte.
+- **Controle de parcelas:** compras parceladas ficam ligadas umas às outras e aparecem automaticamente mês a mês.
+
+## 💳 Cartões e Faturas Sempre à Vista
+- Visualize o **limite usado** e o **valor disponível** de cada cartão.
+- Receba avisos automáticos ao atingir **80%** e **100%** do limite.
+- **Sem duplicidade:** pagar uma fatura reduz seu saldo, mas não duplica a despesa.
+
+## 📊 Resumo do Mês
+Tenha clareza total sobre sua vida financeira:
+- Quanto entrou e quanto saiu em dinheiro.
+- O que ainda deve de fatura.
+- Para onde seu dinheiro foi, **categoria por categoria**.
+- **Radar de parcelas:** visualize seus compromissos dos próximos 6 meses.
+
+## 🎯 Metas com Plano
+Você diz o sonho, o valor e o prazo, e a Clara calcula exatamente **quanto guardar por mês**. Cada aporte registrado aproxima você da sua meta.
+
+## 🔔 Alertas Antes de Virar Problema
+Fique no controle com notificações personalizáveis (você pode ligar ou desligar cada uma):
+- Lembretes de fechamento e vencimento.
+- Alertas de limite do cartão.
+- Resumo semanal.
+
+## 🔒 É Só Seu
+Cada pessoa tem seu próprio espaço, com nome, renda e preferências. Você tem total controle e pode **excluir sua conta e todos os dados quando quiser**.
+
+
+## Reflexão
+### O que funcionou bem?
+O refinamento do PRD previamente feito com o Gemini ajudou bastante, devido a baixa quantidade de créditos do lovable  
+
+### O que não funcionou como o esperado? 
+As baixas interações com Lovable, consumo alto te tokens
+
+### O que aprendeu sobre conversar com IAs?
+Que é sempre ser o mais claro e explicito possível o que você quer
 
 ## 💬 Conclusão
 
